@@ -4,7 +4,7 @@
 
 **Problem:** Segmenting semantically meaningful text from engineering drawings (such as blueprints and schematics) is a rather more difficult job than, for example, OCR on text from standardized printed pages like books, newspapers, or magazines.
 
-**Approach:** Fine-tuning the [Kraken](https://github.com/mittagessen/kraken) convolutional neural network, which was trained on pages or images with more distortion and other abberations. I developed and ran ML experiments for optical character recognition, iterating between data preprocessing and experimental testing. As part of the process, I streamlined and improved the data processing pipeline, improved training data accounting and quality, and improved results assessment and validation. Finally, I contributed to the final report for the Department of Energy grant supporting this research.
+**Approach:** Fine-tuning the [Kraken](https://github.com/mittagessen/kraken) convolutional neural network, which was trained on pages or images with more distortion and other abberations. I developed and ran ML experiments for optical character recognition, iterating between data preprocessing and experimental testing. As part of the process, I streamlined and improved the data processing pipeline, improved training data accounting and quality, and improved results assessment and validation, ultimately improving model accuracy. Finally, I contributed to the final report for the Department of Energy grant supporting this research.
 
 <!-- To segment and extract useful building data from engineering drawings, I developed and ran ML experiments for optical character recognition with the Kraken convolutional neural network. Mainly, segmenting semantically meaningful text from engineering drawings like blueprints and schematics is a rather more difficult job than, say, text from standardized printed pages like books, newspapers, or magazines. Consequently, I fine-tuned Kraken, which was trained on pages or images with quite a bit more distortion and other abberations.
 
@@ -28,7 +28,10 @@ A series of data science tutorials and open source evangelism for Onboard Data, 
 
 # Cognitive Science Research
 
-### A Bayesian Model of Cue-based Cardinal Direction Estimation \[[pdf](/pdf/CDudasThomas_Psychonomic_2021.pdf)\]
+###
+
+A Bayesian Model of Cue-based Cardinal Direction Estimation \[[pdf](/pdf/CDudasThomas_Psychonomic_2021.pdf)\]
+
 [<img src="images/model_results.png?raw=true"/>](/pdf/CDudasThomas_Psychonomic_2021.pdf)
 
 ---
